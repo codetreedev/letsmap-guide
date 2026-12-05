@@ -3,8 +3,6 @@ Autor: **Paweł Bednarczyk**
 
 Tryb ciemności to zaawansowana funkcjonalność, która zmienia sposób, w jaki uczestnicy widzą mapę podczas gry. Zamiast pełnej widoczności, mapa jest zakryta ciemnością — widoczny jest tylko obszar wokół aktualnej pozycji GPS gracza. Dzięki temu uczestnicy muszą fizycznie eksplorować teren, żeby odkryć rozmieszczenie punktów.
 
-Tryb ciemności jest funkcją **eksperymentalną** — działa stabilnie, ale może być rozwijany w kolejnych wersjach.
-
 ## Jak włączyć?
 
 Tryb ciemności włącza się w zaawansowanych ustawieniach wydarzenia (**Tryb ciemności na mapie → Włączony**). Organizator może przetestować jego wygląd bezpośrednio z panelu admina, zmieniając ustawienia mapy w prawym górnym rogu widoku mapy.
