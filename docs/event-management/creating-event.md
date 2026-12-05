@@ -79,34 +79,34 @@ Opcjonalna konfiguracja zasad gry dla zaawansowanych organizatorów:
 - Częściowo przeźroczysty: Zebrane punkty są pokazane na mapie jako przyciemnione
 - Ukryty: Zebrane punkty są całkowicie ukryte na mapie
 
-**Tryb ciemności na mapie** *(eksperymentalne)*
+**Tryb ciemności na mapie**
 - Włączony: Mapa jest pokryta ciemnością — uczestnicy widzą tylko obszar wokół swojej pozycji GPS. Jako administrator możesz przetestować ten tryb zmieniając ustawienia mapy w prawym górnym rogu widoku mapy
 - Wyłączony: Mapa jest w pełni widoczna
 
-**Zasięg widoczności (dokładna lokalizacja)** *(eksperymentalne, widoczne gdy tryb ciemności włączony)*
+**Zasięg widoczności (dokładna lokalizacja)** *(widoczne gdy tryb ciemności włączony)*
 - Określa promień widocznego obszaru gdy GPS ma wysoką dokładność: 10 / 20 / 30 / 50 / 100 / 300 / 500 / 1000 metrów
 - Domyślnie: 30 metrów
 
-**Zasięg widoczności (niedokładna lokalizacja)** *(eksperymentalne, widoczne gdy tryb ciemności włączony)*
+**Zasięg widoczności (niedokładna lokalizacja)** *(widoczne gdy tryb ciemności włączony)*
 - Określa promień widocznego obszaru gdy GPS ma niską dokładność: 5 / 10 / 20 / 30 / 50 metrów
 - Domyślnie: 5 metrów
 
-**Radar najbliższego punktu** *(eksperymentalne, widoczne gdy tryb ciemności włączony)*
+**Radar najbliższego punktu** *(widoczne gdy tryb ciemności włączony)*
 - Włączony: Na krawędzi widocznego obszaru pojawia się wskaźnik kierunku i odległości do najbliższego niezebranego punktu
 - Wyłączony: Radar jest ukryty
 
-**Liczba radarów** *(eksperymentalne, widoczne gdy radar włączony)*
+**Liczba radarów** *(widoczne gdy radar włączony)*
 - Liczba punktów jednocześnie pokazywanych na radarze: 1 / 2 / 3 / 4 / 5
 
-**Podgląd kategorii punktu na radarze** *(eksperymentalne, widoczne gdy radar włączony)*
+**Podgląd kategorii punktu na radarze** *(widoczne gdy radar włączony)*
 - Włączony: Obok wskaźnika dystansu wyświetlana jest miniaturka punktu (kształt i kolor kategorii)
 - Wyłączony: Na radarze wyświetlany jest tylko dystans
 
-**Odkrywanie mapy (mgła wojny)** *(eksperymentalne, widoczne gdy tryb ciemności włączony)*
+**Odkrywanie mapy (mgła wojny)** *(widoczne gdy tryb ciemności włączony)*
 - Włączone: Odwiedzone obszary pozostają widoczne na mapie. Uwaga: aktualnie odkryta mapa nie jest synchronizowana między urządzeniami
 - Wyłączone: Widoczny tylko obszar wokół bieżącej pozycji
 
-**Czas wygasania odkrytych kafelków** *(eksperymentalne, widoczne gdy odkrywanie mapy włączone)*
+**Czas wygasania odkrytych kafelków** *(widoczne gdy odkrywanie mapy włączone)*
 - Określa po jakim czasie odkryte obszary znikają z mapy: 1 min / 3 min / 5 min / 10 min / 15 min / 30 min / 1 godzina / nie czyść (do wyczerpania limitu 10 000 lokalizacji)
 - Domyślnie: 5 minut
 
