@@ -28,7 +28,7 @@ Aby utworzyć nowe wydarzenie:
 #### Wymagane pola:
 
 **Nazwa wydarzenia**
-- Długość: 3-45 znaków
+- Długość: 3–64 znaki
 - Wymaga podania unikalnej nazwy identyfikującej wydarzenie
 - Przykład: "Rajd po Starym Mieście", "Poszukiwanie skarbów 2024"
 
