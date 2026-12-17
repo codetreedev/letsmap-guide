@@ -7,6 +7,8 @@ Punkty rozmieszczane na mapie są najważniejszymi elementami aplikacji, dlatego
 
 Formularz tworzenia punktów składa się z sześciu głównych sekcji, które pozwalają na pełną konfigurację punktów w wydarzeniu.
 
+W panelu organizatora te ustawienia są w pięciu zakładkach: **Podstawowe** (razem z mapą), **Typ punktu**, **Zadanie**, **Widoczność** i **Po zebraniu**. Zakładka, w której trzeba coś poprawić, jest oznaczona.
+
 ## Struktura formularza tworzenia punktów
 
 ### 1. Informacje ogólne
