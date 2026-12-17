@@ -13,7 +13,7 @@ Formularz tworzenia punktów składa się z sześciu głównych sekcji, które p
 
 **Podstawowe dane punktu**:
 - **Nazwa punktu**: Nazwa punktu widoczna dla uczestników
-- **Opis punktu**: Opis punktu widoczny dla użytkowników, można zawrzeć w nim fabularną historię, zagadkę lub podpowiedzi gdzie dokładnie szukać karteczki z punktem
+- **Opis punktu**: Opis punktu widoczny dla użytkowników, można zawrzeć w nim fabularną historię, zagadkę lub podpowiedzi gdzie dokładnie szukać karteczki z punktem. Możesz wstawić zdjęcie, film lub nagranie ([pliki wydarzenia](features/event-files.md#pliki-wydarzenia))
 
 ### 2. Typ punktu
 
