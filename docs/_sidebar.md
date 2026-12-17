@@ -61,6 +61,7 @@
       * [Najczęstsze problemy](features/market.md#najczęstsze-problemy)
 
 * Aktualizacje wersji
+  * [7.1.0](versions/7.1.0.md#wersja-710)
   * [7.0.0](versions/7.0.0.md#wersja-700)
   * [6.3.0](versions/6.3.0.md#wersja-630)
   * [6.2.0](versions/6.2.0.md#wersja-620)
