@@ -51,7 +51,7 @@ Odpowiedź jest oceniana w całości — jest albo w pełni poprawna, albo błę
 
 ## Treść zadania
 
-- **Pytanie (opcjonalne)** — obsługuje to samo formatowanie i multimedia co opis punktu. Przy punkcie zbieranym tylko w pobliżu drużyna zobaczy pytanie dopiero po podejściu.
+- **Pytanie (opcjonalne)** — obsługuje to samo formatowanie i [multimedia](features/event-files.md#pliki-wydarzenia) co opis punktu. Przy punkcie zbieranym tylko w pobliżu drużyna zobaczy pytanie dopiero po podejściu.
 - Pod formularzem widać podgląd **Tak zobaczy to drużyna**, a błędy do poprawienia są zebrane w sekcji **Popraw przed zapisaniem**.
 
 ## Ustawienia zaawansowane
