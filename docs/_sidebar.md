@@ -53,6 +53,7 @@
   * [Pliki wydarzenia](features/event-files.md#pliki-wydarzenia)
     * [Jakie pliki można wgrać?](features/event-files.md#jakie-pliki-można-wgrać)
     * [Jak wstawić plik?](features/event-files.md#jak-wstawić-plik)
+  * [Import i eksport gry](features/game-import-export.md#import-i-eksport-gry)
   * [Widok gracza](features/player-view.md#widok-gracza)
   * [Wirtualny ruch](features/virtual-movement.md#wirtualny-ruch)
   * [Sklep w aplikacji](features/market.md?id=sklep-w-aplikacji)
