@@ -6,7 +6,7 @@ Kategorie punktów są kluczowym elementem systemu Let's Map, umożliwiającym e
 ## Czym są kategorie punktów
 
 Kategorie punktów to system klasyfikacji, który pozwala na:
-- **Nadawanie wartości punktowych** - każda kategoria ma przypisaną wartość punktową od -10,000 do +10,000
+- **Nadawanie wartości punktowych** - każda kategoria ma przypisaną wartość punktową od −999 do 999 punktów zwycięstwa
 - **Wizualne rozróżnianie punktów** - kategorie definiują kolory wypełnienia i obramowania punktów na mapie
 - **Organizację punktów** - logiczne grupowanie punktów według tematu, zadania lub typu
 - **Kontrolę systemu punktowego** - elastyczne zarządzanie wartościami punktów w wydarzeniu
@@ -16,9 +16,9 @@ Kategorie punktów to system klasyfikacji, który pozwala na:
 Każda kategoria punktów składa się z następujących elementów:
 
 ### Podstawowe informacje
-- **Nazwa kategorii** (1-45 znaków) - obowiązkowa, opisowa nazwa kategorii
-- **Opis kategorii** (do 1000 znaków) - opcjonalny, szczegółowy opis z możliwością dodania linków
-- **Wartość punktowa** (liczba całkowita -10,000 do +10,000) - określa ile punktów otrzymuje zespół za zebranie punktu tej kategorii
+- **Nazwa kategorii** (1–64 znaki) - obowiązkowa, opisowa nazwa kategorii
+- **Opis kategorii** (do 10 000 znaków) - opcjonalny, szczegółowy opis z możliwością dodania linków
+- **Wartość punktowa** (liczba całkowita od −999 do 999) – określa, o ile zmieni się liczba punktów zwycięstwa drużyny po zebraniu punktu tej kategorii
 
 ### Wygląd wizualny
 - **Kolor wypełnienia** - kolor wnętrza punktu na mapie
