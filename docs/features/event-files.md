@@ -25,10 +25,10 @@ Miejsce na wszystkie pliki wydarzenia i największy rozmiar jednego pliku zależ
 | Minimalny (bezpłatny) | 100 MB | 20 MB |
 | Podstawowy | 500 MB | 30 MB |
 | Premium | 1 GB | 50 MB |
-| Pakiet – Na start | 2 GB | 100 MB |
-| Pakiet – W sam raz | 5 GB | 200 MB |
-| Pakiet – Na całość | 10 GB | 300 MB |
-| Scenariusz XL | 10 GB | 300 MB |
+| Pakiet – Na start | 1 GB | 100 MB |
+| Pakiet – W sam raz | 2 GB | 200 MB |
+| Pakiet – Na całość | 5 GB | 300 MB |
+| Scenariusz XL | 5 GB | 300 MB |
 
 Na górze ekranu **Pliki wydarzenia** widzisz, ile miejsca już zajęto. W [grach publicznych](features/public-events.md#gry-publiczne) nie można wgrywać plików.
 
