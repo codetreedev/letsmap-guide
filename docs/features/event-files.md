@@ -12,11 +12,25 @@ Zdjęcia, filmy i nagrania możesz wgrać do wydarzenia i wstawić w treść gry
 | Filmy | MP4, WebM, MOV |
 | Nagrania | MP3, M4A, AAC, OGG, WAV, WEBA |
 
-Jeden plik może mieć do **20 MB**. Miejsce na wszystkie pliki wydarzenia zależy od jego planu. Na górze ekranu **Pliki wydarzenia** widzisz, ile już zajęto.
-
 Przed wysłaniem aplikacja i panel usuwają ze zdjęć i filmów informacje o miejscu, czasie i urządzeniu. Sam obraz się nie zmienia.
 
 > **Wskazówka:** gracze często korzystają z Internetu w telefonie. Krótki film i mniejsze zdjęcie wczytają się szybciej.
+
+## Ile miejsca na pliki?
+
+Miejsce na wszystkie pliki wydarzenia i największy rozmiar jednego pliku zależą od planu wydarzenia:
+
+| Plan | Miejsce na pliki w wydarzeniu | Jeden plik |
+|---|---:|---:|
+| Minimalny (bezpłatny) | 100 MB | 20 MB |
+| Podstawowy | 500 MB | 30 MB |
+| Premium | 1 GB | 50 MB |
+| Pakiet – Na start | 2 GB | 100 MB |
+| Pakiet – W sam raz | 5 GB | 200 MB |
+| Pakiet – Na całość | 10 GB | 300 MB |
+| Scenariusz XL | 10 GB | 300 MB |
+
+Na górze ekranu **Pliki wydarzenia** widzisz, ile miejsca już zajęto. W [grach publicznych](features/public-events.md#gry-publiczne) nie można wgrywać plików.
 
 ## Jak wstawić plik?
 

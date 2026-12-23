@@ -52,6 +52,7 @@
     * [Narzędzia organizatora](features/point-challenges.md#narzędzia-organizatora)
   * [Pliki wydarzenia](features/event-files.md#pliki-wydarzenia)
     * [Jakie pliki można wgrać?](features/event-files.md#jakie-pliki-można-wgrać)
+    * [Ile miejsca na pliki?](features/event-files.md#ile-miejsca-na-pliki)
     * [Jak wstawić plik?](features/event-files.md#jak-wstawić-plik)
   * [Import i eksport gry](features/game-import-export.md#import-i-eksport-gry)
   * [Widok gracza](features/player-view.md#widok-gracza)
