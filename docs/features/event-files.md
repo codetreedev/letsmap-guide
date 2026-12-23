@@ -23,7 +23,7 @@ Miejsce na wszystkie pliki wydarzenia i największy rozmiar jednego pliku zależ
 | Plan | Miejsce na pliki w wydarzeniu | Jeden plik |
 |---|---:|---:|
 | Minimalny (bezpłatny) | 100 MB | 20 MB |
-| Podstawowy | 500 MB | 30 MB |
+| Podstawowy | 500 MB | 20 MB |
 | Premium | 1 GB | 50 MB |
 | Pakiet – Na start | 1 GB | 100 MB |
 | Pakiet – W sam raz | 2 GB | 200 MB |
