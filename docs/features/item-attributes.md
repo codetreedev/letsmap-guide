@@ -25,7 +25,7 @@ Modyfikuje odległość wymaganą do zebrania punktu przez GPS.
 **Parametr**: Bonus (metry) — wartość dodatnia zwiększa zasięg, ujemna go zmniejsza.
 
 **Ograniczenia**:
-- Ostateczny zasięg zawsze mieści się w zakresie **10–60 metrów**, niezależnie od sumy bonusów
+- Ostateczny zasięg zawsze mieści się w zakresie **10–80 metrów**, niezależnie od sumy bonusów
 - Na przedmiot można dodać **tylko jeden** atrybut tego typu
 - Posiadając wiele sztuk przedmiotu, efekt jest mnożony przez ilość
 

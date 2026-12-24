@@ -34,7 +34,7 @@ Pole **Co musi zrobić drużyna** określa rodzaj zadania:
 | **Uzupełnij luki** | Uzupełnia brakujące słowa w zdaniu, wpisując je lub wybierając z puli słów | Zdanie z lukami, opcjonalnie pulę słów i słowa-zmyłki |
 | **Kolejność** | Układa elementy we właściwej kolejności (przeciągając lub strzałkami) | Elementy w poprawnej kolejności — każda drużyna zobaczy je wymieszane |
 | **Kod QR** | Skanuje aparatem kod QR wydrukowany i zawieszony przy punkcie albo wpisuje znaki spod kodu | Nic: kod tworzy się sam. Kartki drukujesz przyciskiem **Generuj kody QR** na liście punktów ([więcej](features/qr-codes.md#zbieranie-punktu-kodem-qr)) |
-| **Kilka zadań** | Rozwiązuje kilka zadań różnych rodzajów i wysyła odpowiedzi razem | Od 2 do 5 zadań, każde z własnym rodzajem i pytaniem |
+| **Kilka zadań** | Rozwiązuje kilka zadań różnych rodzajów i wysyła odpowiedzi razem | Od 2 do 10 zadań, każde z własnym rodzajem i pytaniem |
 
 Odpowiedź jest oceniana w całości — jest albo w pełni poprawna, albo błędna (nie ma punktów częściowych).
 
